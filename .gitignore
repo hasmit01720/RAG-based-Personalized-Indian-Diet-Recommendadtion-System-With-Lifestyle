@@ -33,3 +33,6 @@ yarn-error.log*
 __pycache__/
 *.pyc
 .pytest_cache/
+# Large files
+rag/chunks_export.json
+rag/checkpoint.json
