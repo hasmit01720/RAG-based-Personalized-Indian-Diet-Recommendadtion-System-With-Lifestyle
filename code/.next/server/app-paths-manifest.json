@@ -1,0 +1,4 @@
+{
+  "/diet-form/page": "app/diet-form/page.js",
+  "/auth/page": "app/auth/page.js"
+}

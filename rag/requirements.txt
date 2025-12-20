@@ -1,0 +1,49 @@
+# LangChain Core
+langchain
+langchain-core
+
+# OpenAI Integration
+langchain-openai
+openai
+flask
+# Anthropic Integration
+langchain-anthropic
+
+# Google Gemini (PaLM) Integration
+langchain-google-genai
+google-generativeai
+
+ragas 
+datasets  
+rouge-score
+
+accelerate
+
+# Hugging Face Integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+# Environment Variable Management
+python-dotenv
+
+# Machine Learning Utilities
+numpy<2.0
+scikit-learn
+
+pandas
+faiss-cpu
+sentence-transformers 
+PyPDF2 
+Pillow 
+pytesseract
+#pickle  
+pycryptodome
+
+unstructured[pdf]
+torch>=2.6.0
+torchvision>=0.18.0
+#torchaudio==2.2.2+cu121
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+git+https://github.com/dorianbrown/rank_bm25.git
